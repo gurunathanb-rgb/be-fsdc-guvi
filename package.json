@@ -1,0 +1,31 @@
+{
+  "name": "be_fsdcweeb41",
+  "version": "1.0.0",
+  "description": "note application",
+  "keywords": [
+    "nodejs",
+    "server",
+    "http"
+  ],
+  "homepage": "https://github.com/gurunathanb-rgb/be-fsdc-guvi#readme",
+  "bugs": {
+    "url": "https://github.com/gurunathanb-rgb/be-fsdc-guvi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gurunathanb-rgb/be-fsdc-guvi.git"
+  },
+  "license": "ISC",
+  "author": "Gurunathan Balakrishnan",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14",
+    "xlsx": "^0.18.5"
+  }
+}
